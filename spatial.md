@@ -2,11 +2,19 @@
 
 ## mouse-brain-1
 
-- HTML report(9.2M): https://singleronbio-opendata.oss-cn-hangzhou.aliyuncs.com/datasets/spatial/mouse-brain-1/Mbrain_FFPE_96_96_5_1029_report.html
+4mm * 4mm, 96 * 96 spots
 
-- Matrix and image(235M): https://singleronbio-opendata.oss-cn-hangzhou.aliyuncs.com/datasets/spatial/mouse-brain-1/matrix_image.tar
+- HTML report(8.52M): https://singleronbio-opendata.oss-cn-hangzhou.aliyuncs.com/datasets/spatial/mouse-brain-1/mouse-brain-1_report.html
 
-- BAM(41G): https://singleronbio-opendata.oss-cn-hangzhou.aliyuncs.com/datasets/spatial/mouse-brain-1/mouse-brain-1_Aligned.sortedByCoord.out.bam
+- Output(2.05G): https://singleronbio-opendata.oss-cn-hangzhou.aliyuncs.com/datasets/spatial/mouse-brain-1/output.tar
+
+## mouse-brain-2
+
+6mm * 6mm, 144 * 144 spots
+
+- HTML report(9.07M): https://singleronbio-opendata.oss-cn-hangzhou.aliyuncs.com/datasets/spatial/mouse-brain-2/Mus_brain_0812_1_6mm_0817Lib_report.html
+
+- Output(2.93G): https://singleronbio-opendata.oss-cn-hangzhou.aliyuncs.com/datasets/spatial/mouse-brain-2/output.tar
 
 ## mouse-intestine-1
 
